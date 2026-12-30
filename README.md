@@ -17,9 +17,9 @@ Language: Java, Golang, Python, TypeScript, PHP
 ![all-time](https://img.shields.io/endpoint?url=https://wakapi.arorms.cn/api/compat/shields/v1/cacc/interval:all_time&label=Coding+time+from+28+Jan.+2026&color=blue)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=1A202C&title_color=58A6FF&icon_color=58A6FF&text_color=ffffff&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10&hide_border=true">
-  <img alt="Wakapi Stats" src="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=1A202C&title_color=58A6FF&icon_color=58A6FF&text_color=ffffff&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&border_color=30363D&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=1F2328&border_color=D0D7DE&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10">
+  <img alt="Wakapi Stats" src="https://github-readme-stats-two-pi-43.vercel.app/api/wakatime?username=cacc&api_domain=wakapi.arorms.cn&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&border_color=30363D&custom_title=Wakapi+Stats+%28All+Time%29&layout=compact&langs_count=10">
 </picture>
 
 ## Contacts
